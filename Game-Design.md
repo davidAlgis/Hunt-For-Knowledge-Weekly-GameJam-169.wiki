@@ -1,6 +1,6 @@
 # Contexte
 
-Une civilisation (TODO: trouver un nom) a disparu (TODO: cause à définir, volcan, météorite, etc... ?). 
+Une civilisation (TODO: trouver un nom, evariste) a disparu (TODO: cause à définir, volcan, météorite, etc... ?). 
 Cette civilisation possède un unique moyen de communication : l'écrit. (TODO : pourquoi ?)
 Le protagoniste de l'histoire se retrouve sur les lieux de la disparition de cette civilisation avec comme seule information que cette civilisation possédait un merveilleux trésor. De plus, le protagoniste possède une phrase écrite dans l'alphabet de la civilisation décrivant comment trouver le coffre.
 
